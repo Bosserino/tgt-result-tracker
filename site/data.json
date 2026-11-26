@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-03T17:13:49+00:00",
+ "updated": "2026-11-26T22:49:47+00:00",
  "events": [
+  {
+   "id": "1000090",
+   "title": "2027 Stuttgart Pokémon VGC Regional Championships",
+   "date": "November 28-29, 2026",
+   "start": "2026-11-28",
+   "kind": "Regional",
+   "complete": false,
+   "entrants": 356,
+   "url": "https://www.pokedata.ovh/standings2/1000090/Masters",
+   "results": [
+    {
+     "name": "Giovanni Candigliota",
+     "country": "IT",
+     "place": 352,
+     "record": "0-0",
+     "top": "Top 512",
+     "day2": false,
+     "topcut": false,
+     "team": []
+    }
+   ]
+  },
   {
    "id": "1000080",
    "title": "2027 Gdansk Pokémon VGC Regional Championships",
