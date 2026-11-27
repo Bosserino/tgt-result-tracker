@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T14:43:12+00:00",
+ "updated": "2026-11-27T23:14:49+00:00",
  "events": [
   {
    "id": "1000090",
@@ -8,15 +8,55 @@
    "start": "2026-11-28",
    "kind": "Regional",
    "complete": false,
-   "entrants": 497,
+   "entrants": 903,
    "url": "https://www.pokedata.ovh/standings2/1000090/Masters",
    "results": [
     {
-     "name": "Giovanni Candigliota",
+     "name": "Federico Masu",
      "country": "IT",
-     "place": 491,
+     "place": 18,
+     "record": "0-0",
+     "top": "Top 32",
+     "day2": false,
+     "topcut": false,
+     "team": []
+    },
+    {
+     "name": "Roberto Retico",
+     "country": "IT",
+     "place": 157,
+     "record": "0-0",
+     "top": "Top 256",
+     "day2": false,
+     "topcut": false,
+     "team": []
+    },
+    {
+     "name": "Jean Chazelle",
+     "country": "FR",
+     "place": 161,
+     "record": "0-0",
+     "top": "Top 256",
+     "day2": false,
+     "topcut": false,
+     "team": []
+    },
+    {
+     "name": "Francesco Magurno",
+     "country": "IT",
+     "place": 365,
      "record": "0-0",
      "top": "Top 512",
+     "day2": false,
+     "topcut": false,
+     "team": []
+    },
+    {
+     "name": "Giovanni Candigliota",
+     "country": "IT",
+     "place": 894,
+     "record": "0-0",
+     "top": "Top 1024",
      "day2": false,
      "topcut": false,
      "team": []
