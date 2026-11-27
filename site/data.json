@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T22:49:47+00:00",
+ "updated": "2026-11-27T04:48:43+00:00",
  "events": [
   {
    "id": "1000090",
@@ -8,13 +8,13 @@
    "start": "2026-11-28",
    "kind": "Regional",
    "complete": false,
-   "entrants": 356,
+   "entrants": 403,
    "url": "https://www.pokedata.ovh/standings2/1000090/Masters",
    "results": [
     {
      "name": "Giovanni Candigliota",
      "country": "IT",
-     "place": 352,
+     "place": 398,
      "record": "0-0",
      "top": "Top 512",
      "day2": false,
