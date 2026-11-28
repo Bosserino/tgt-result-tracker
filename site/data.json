@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:55:03+00:00",
+ "updated": "2026-11-28T21:34:39+00:00",
  "events": [
   {
    "id": "1000090",
@@ -14,52 +14,237 @@
     {
      "name": "Federico Masu",
      "country": "IT",
-     "place": 9,
-     "record": "5-0",
-     "top": "Top 16",
+     "place": 8,
+     "record": "7-1",
+     "top": "Top 8",
      "day2": false,
      "topcut": false,
-     "team": []
+     "team": [
+      {
+       "name": "Pelipper",
+       "item": "Focus Sash",
+       "ability": "Drizzle",
+       "sprite": "sprites/pelipper.png"
+      },
+      {
+       "name": "Grimmsnarl",
+       "item": "Light Clay",
+       "ability": "Prankster",
+       "sprite": "sprites/grimmsnarl.png"
+      },
+      {
+       "name": "Farigiraf",
+       "item": "Sitrus Berry",
+       "ability": "Armor Tail",
+       "sprite": "sprites/farigiraf.png"
+      },
+      {
+       "name": "Charizard",
+       "item": "Charizardite Y",
+       "ability": "Blaze",
+       "sprite": "sprites/charizard.png"
+      },
+      {
+       "name": "Archaludon",
+       "item": "Leftovers",
+       "ability": "Stamina",
+       "sprite": "sprites/archaludon.png"
+      },
+      {
+       "name": "Swampert",
+       "item": "Swampertite",
+       "ability": "Torrent",
+       "sprite": "sprites/swampert.png"
+      }
+     ]
     },
     {
      "name": "Giovanni Candigliota",
      "country": "IT",
-     "place": 64,
-     "record": "4-1",
-     "top": "Top 64",
+     "place": 72,
+     "record": "6-2",
+     "top": "Top 128",
      "day2": false,
      "topcut": false,
-     "team": []
+     "team": [
+      {
+       "name": "Pelipper",
+       "item": "Focus Sash",
+       "ability": "Drizzle",
+       "sprite": "sprites/pelipper.png"
+      },
+      {
+       "name": "Swampert",
+       "item": "Swampertite",
+       "ability": "Torrent",
+       "sprite": "sprites/swampert.png"
+      },
+      {
+       "name": "Charizard",
+       "item": "Charizardite Y",
+       "ability": "Blaze",
+       "sprite": "sprites/charizard.png"
+      },
+      {
+       "name": "Grimmsnarl",
+       "item": "Light Clay",
+       "ability": "Prankster",
+       "sprite": "sprites/grimmsnarl.png"
+      },
+      {
+       "name": "Farigiraf",
+       "item": "Sitrus Berry",
+       "ability": "Armor Tail",
+       "sprite": "sprites/farigiraf.png"
+      },
+      {
+       "name": "Archaludon",
+       "item": "Leftovers",
+       "ability": "Stamina",
+       "sprite": "sprites/archaludon.png"
+      }
+     ]
     },
     {
      "name": "Francesco Magurno",
      "country": "IT",
-     "place": 114,
-     "record": "4-1",
+     "place": 73,
+     "record": "6-2",
      "top": "Top 128",
      "day2": false,
      "topcut": false,
-     "team": []
-    },
-    {
-     "name": "Roberto Retico",
-     "country": "IT",
-     "place": 192,
-     "record": "3-2",
-     "top": "Top 256",
-     "day2": false,
-     "topcut": false,
-     "team": []
+     "team": [
+      {
+       "name": "Charizard",
+       "item": "Charizardite Y",
+       "ability": "Blaze",
+       "sprite": "sprites/charizard.png"
+      },
+      {
+       "name": "Swampert",
+       "item": "Swampertite",
+       "ability": "Torrent",
+       "sprite": "sprites/swampert.png"
+      },
+      {
+       "name": "Grimmsnarl",
+       "item": "Light Clay",
+       "ability": "Prankster",
+       "sprite": "sprites/grimmsnarl.png"
+      },
+      {
+       "name": "Farigiraf",
+       "item": "Sitrus Berry",
+       "ability": "Armor Tail",
+       "sprite": "sprites/farigiraf.png"
+      },
+      {
+       "name": "Pelipper",
+       "item": "Focus Sash",
+       "ability": "Drizzle",
+       "sprite": "sprites/pelipper.png"
+      },
+      {
+       "name": "Archaludon",
+       "item": "Leftovers",
+       "ability": "Stamina",
+       "sprite": "sprites/archaludon.png"
+      }
+     ]
     },
     {
      "name": "Jean Chazelle",
      "country": "FR",
-     "place": 764,
-     "record": "2-3",
+     "place": 567,
+     "record": "4-4",
      "top": "Top 1024",
      "day2": false,
      "topcut": false,
-     "team": []
+     "team": [
+      {
+       "name": "Archaludon",
+       "item": "Leftovers",
+       "ability": "Stamina",
+       "sprite": "sprites/archaludon.png"
+      },
+      {
+       "name": "Farigiraf",
+       "item": "Sitrus Berry",
+       "ability": "Armor Tail",
+       "sprite": "sprites/farigiraf.png"
+      },
+      {
+       "name": "Swampert",
+       "item": "Swampertite",
+       "ability": "Torrent",
+       "sprite": "sprites/swampert.png"
+      },
+      {
+       "name": "Pelipper",
+       "item": "Focus Sash",
+       "ability": "Drizzle",
+       "sprite": "sprites/pelipper.png"
+      },
+      {
+       "name": "Grimmsnarl",
+       "item": "Light Clay",
+       "ability": "Prankster",
+       "sprite": "sprites/grimmsnarl.png"
+      },
+      {
+       "name": "Charizard",
+       "item": "Charizardite Y",
+       "ability": "Blaze",
+       "sprite": "sprites/charizard.png"
+      }
+     ]
+    },
+    {
+     "name": "Roberto Retico",
+     "country": "IT",
+     "place": 596,
+     "record": "3-5",
+     "top": "Top 1024",
+     "day2": false,
+     "topcut": false,
+     "team": [
+      {
+       "name": "Grimmsnarl",
+       "item": "Light Clay",
+       "ability": "Prankster",
+       "sprite": "sprites/grimmsnarl.png"
+      },
+      {
+       "name": "Archaludon",
+       "item": "Leftovers",
+       "ability": "Stamina",
+       "sprite": "sprites/archaludon.png"
+      },
+      {
+       "name": "Pelipper",
+       "item": "Focus Sash",
+       "ability": "Drizzle",
+       "sprite": "sprites/pelipper.png"
+      },
+      {
+       "name": "Charizard",
+       "item": "Charizardite Y",
+       "ability": "Blaze",
+       "sprite": "sprites/charizard.png"
+      },
+      {
+       "name": "Farigiraf",
+       "item": "Sitrus Berry",
+       "ability": "Armor Tail",
+       "sprite": "sprites/farigiraf.png"
+      },
+      {
+       "name": "Swampert",
+       "item": "Swampertite",
+       "ability": "Torrent",
+       "sprite": "sprites/swampert.png"
+      }
+     ]
     }
    ]
   },
