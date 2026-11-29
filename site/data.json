@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:34:39+00:00",
+ "updated": "2026-11-29T11:33:35+00:00",
  "events": [
   {
    "id": "1000090",
@@ -14,10 +14,10 @@
     {
      "name": "Federico Masu",
      "country": "IT",
-     "place": 8,
-     "record": "7-1",
-     "top": "Top 8",
-     "day2": false,
+     "place": 19,
+     "record": "9-3",
+     "top": "Top 32",
+     "day2": true,
      "topcut": false,
      "team": [
       {
@@ -61,10 +61,10 @@
     {
      "name": "Giovanni Candigliota",
      "country": "IT",
-     "place": 72,
-     "record": "6-2",
-     "top": "Top 128",
-     "day2": false,
+     "place": 28,
+     "record": "9-2",
+     "top": "Top 32",
+     "day2": true,
      "topcut": false,
      "team": [
       {
@@ -108,10 +108,10 @@
     {
      "name": "Francesco Magurno",
      "country": "IT",
-     "place": 73,
-     "record": "6-2",
+     "place": 79,
+     "record": "8-4",
      "top": "Top 128",
-     "day2": false,
+     "day2": true,
      "topcut": false,
      "team": [
       {
@@ -155,7 +155,7 @@
     {
      "name": "Jean Chazelle",
      "country": "FR",
-     "place": 567,
+     "place": 568,
      "record": "4-4",
      "top": "Top 1024",
      "day2": false,
@@ -202,7 +202,7 @@
     {
      "name": "Roberto Retico",
      "country": "IT",
-     "place": 596,
+     "place": 597,
      "record": "3-5",
      "top": "Top 1024",
      "day2": false,
