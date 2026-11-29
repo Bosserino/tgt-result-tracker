@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:33:35+00:00",
+ "updated": "2026-11-29T19:58:23+00:00",
  "events": [
   {
    "id": "1000090",
@@ -7,14 +7,61 @@
    "date": "November 28-29, 2026",
    "start": "2026-11-28",
    "kind": "Regional",
-   "complete": false,
+   "complete": true,
    "entrants": 982,
    "url": "https://www.pokedata.ovh/standings2/1000090/Masters",
    "results": [
     {
+     "name": "Giovanni Candigliota",
+     "country": "IT",
+     "place": 18,
+     "record": "10-3",
+     "top": "Top 32",
+     "day2": true,
+     "topcut": true,
+     "team": [
+      {
+       "name": "Pelipper",
+       "item": "Focus Sash",
+       "ability": "Drizzle",
+       "sprite": "sprites/pelipper.png"
+      },
+      {
+       "name": "Swampert",
+       "item": "Swampertite",
+       "ability": "Torrent",
+       "sprite": "sprites/swampert.png"
+      },
+      {
+       "name": "Charizard",
+       "item": "Charizardite Y",
+       "ability": "Blaze",
+       "sprite": "sprites/charizard.png"
+      },
+      {
+       "name": "Grimmsnarl",
+       "item": "Light Clay",
+       "ability": "Prankster",
+       "sprite": "sprites/grimmsnarl.png"
+      },
+      {
+       "name": "Farigiraf",
+       "item": "Sitrus Berry",
+       "ability": "Armor Tail",
+       "sprite": "sprites/farigiraf.png"
+      },
+      {
+       "name": "Archaludon",
+       "item": "Leftovers",
+       "ability": "Stamina",
+       "sprite": "sprites/archaludon.png"
+      }
+     ]
+    },
+    {
      "name": "Federico Masu",
      "country": "IT",
-     "place": 19,
+     "place": 24,
      "record": "9-3",
      "top": "Top 32",
      "day2": true,
@@ -59,56 +106,9 @@
      ]
     },
     {
-     "name": "Giovanni Candigliota",
-     "country": "IT",
-     "place": 28,
-     "record": "9-2",
-     "top": "Top 32",
-     "day2": true,
-     "topcut": false,
-     "team": [
-      {
-       "name": "Pelipper",
-       "item": "Focus Sash",
-       "ability": "Drizzle",
-       "sprite": "sprites/pelipper.png"
-      },
-      {
-       "name": "Swampert",
-       "item": "Swampertite",
-       "ability": "Torrent",
-       "sprite": "sprites/swampert.png"
-      },
-      {
-       "name": "Charizard",
-       "item": "Charizardite Y",
-       "ability": "Blaze",
-       "sprite": "sprites/charizard.png"
-      },
-      {
-       "name": "Grimmsnarl",
-       "item": "Light Clay",
-       "ability": "Prankster",
-       "sprite": "sprites/grimmsnarl.png"
-      },
-      {
-       "name": "Farigiraf",
-       "item": "Sitrus Berry",
-       "ability": "Armor Tail",
-       "sprite": "sprites/farigiraf.png"
-      },
-      {
-       "name": "Archaludon",
-       "item": "Leftovers",
-       "ability": "Stamina",
-       "sprite": "sprites/archaludon.png"
-      }
-     ]
-    },
-    {
      "name": "Francesco Magurno",
      "country": "IT",
-     "place": 79,
+     "place": 76,
      "record": "8-4",
      "top": "Top 128",
      "day2": true,
